@@ -65,4 +65,4 @@ Part 3:
 
 When given a sensor that ranges from 0-19.65 kOhms and a 14.1 voltage, a resistance with 35.76 Ohms needs to be put in series with the sensor to yield a voltage output between 0-5 V across the sensor. Lastly, if the maximum current for the sensor is .4 mA, the sensor will still work. The maximum current for this circuit is 0.39 mA.
 
-#Discussion  
+# Discussion  
