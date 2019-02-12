@@ -16,10 +16,10 @@ Part 2: Parallel Circuit
 1. Build the specified circuit from the lab manual on the breadboard using the correct voltage and resistors. 
 2. Repeat by building the circuit in the simulation software. 
 
-Part 3: 
+Part 3: Potentiometer 
 1. Do the following calculations to answer the following question: Given a sensor that ranges from 0-19.650K Ohms and a 14.1V input voltage, determine the correct resistance (R?) to place in series with the sensor to yield a voltage output between 0-5V across the sensor.
 
-Part 4: 
+Part 4: TinkerCAD Circuits
 1. Login to TinkerCAD Circuits 
 2. Start a simulation and in the components drop down part, switch to starts, then Arduino, and then select blink. 
 3. Find and run the starter Analog Input. 
@@ -36,6 +36,9 @@ Part 2: Parallel Circuit
 1. Look at the simulation software and determine current I1-I7 from the circuit. 
 2. Use the multimeter to measure the voltage drop across resistors R1-R8 and record in a table. 
 3. Use the circuit in the simulation software to determine the simulated voltage drop across each resistor. 
+
+Part 3: Potentiometer 
+1. 
 
 # Results
 Part 1:
