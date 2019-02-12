@@ -10,11 +10,21 @@ For this lab, the first goal is to use Partsim, a simulation software, to verify
 # Assembly Procedure
 Part 1: Series Circuit
 1. Follow the schematic that corresponds part one on the lab manual and build the circuit on the breadboard using the correct resistors and 10 volts on the DC power supply. 
+
+![](http://i350.photobucket.com/albums/q405/kkr244/IMG_1607_zpsfoxx57ew.jpg)
+
 2. Build the circuit in the simulation software. 
+
+![](http://i350.photobucket.com/albums/q405/kkr244/lab%203%20part%201%20sim_zpsfx6lqlmb.jpg)
 
 Part 2: Parallel Circuit 
 1. Build the specified circuit from the lab manual on the breadboard using the correct voltage and resistors. 
+
+![](http://i350.photobucket.com/albums/q405/kkr244/IMG_1611_zps9ls7isvi.jpg)
+
 2. Repeat by building the circuit in the simulation software. 
+
+![](http://i350.photobucket.com/albums/q405/kkr244/lab%203%20part%202%20sim_zpsm3r4hqe5.jpg)
 
 Part 3: Potentiometer 
 1. Do the following calculations to answer the following question: Given a sensor that ranges from 0-19.650K Ohms and a 14.1V input voltage, determine the correct resistance (R?) to place in series with the sensor to yield a voltage output between 0-5V across the sensor.
